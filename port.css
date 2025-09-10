@@ -1,0 +1,153 @@
+h1, h2, h3, p {
+margin: 0;
+ padding: 0;
+}
+
+ul,ol {
+ list-style: none;
+ padding-left: 0;
+}
+body {
+font-family: 'Times New Roman', Times, serif;
+ background-color: #f4f7fb;
+color: #0c0d0d; 
+line-height: 0.8;
+margin: 0;
+
+}
+
+header {
+background-color: #829ac0; 
+color: rgb(30, 26, 26);
+ display:flex;
+text-align: right;
+padding: 1rem 1rem;
+box-shadow: 0 2px 5px rgba (0,0,0,0.1);
+line-height:0.7;
+}
+.name{
+    align-items: center;
+}
+a{
+color: white;
+text-decoration: none;
+}
+main {
+padding: 2rem 1rem; 
+max-width: 900px; 
+margin: 0 auto;
+}
+ .profile {
+display: flex;
+align-items: center; 
+margin-bottom: 2rem;
+ }
+.photo{
+    flex: 1 1 200px;
+     padding: 0 1rem;
+      max-width: 200px;
+      margin-right: -150px;
+}
+.photo img { 
+    width: 80%;
+     height: auto;
+    border-radius: 8px;
+}
+
+.header-content {
+     text-align: left; 
+     margin-left: auto; 
+     margin-right: 0; 
+     width: fit-content;
+    
+}
+. submenu-content {
+    display: none;
+position: absolute;
+ background-color: #000000;
+color: #292222;
+padding: 0.5rem 1rem;
+border: 1px solid #000000;
+ border-radius: 6px;
+box-shadow: 0 2px 8px rgba (0,0,0,0.1);
+Z-index:1000;}
+
+ .sub-menu{
+font-style: italic;
+color: #191616;}
+
+.sub-menu:hover .submenu-content {
+display: block;}
+.io {
+flex-basis: 100%;
+ margin-top: 1rem;}
+
+.program_lang { 
+    flex-basis: 100%;
+     margin-top: 1rem;
+}
+.lang li {
+padding: 0.25rem 0;
+list-style-type:disc ;
+list-style-position: inside;
+}
+.project{
+flex-basis: 100%; 
+margin-top: 1rem;
+}
+.proj li {
+padding: 0.25rem 0;
+list-style-type: disc;
+list-style-position: inside;
+}
+table {
+border-collapse: collapse;
+width: 100%; margin-top: 2rem;
+box-shadow: 0 2px 8px gba (0,0,0,0.1);
+}
+.profile{
+    display: block;
+
+}
+th, td {
+border: 1px solid #666;
+padding: 0.75rem 1rem;
+ text-align: left;
+}
+
+th {
+background-color: #98a3b1;
+ color: rgb(19, 16, 16);
+ 
+}
+
+footer {
+background-color: #57758d; 
+color: rgb(10, 10, 11);
+text-align: center;
+padding: 1rem;
+ margin-top: 1rem;
+}
+.social-link a{
+    padding: 20px 30px;
+    color:lightblue;
+    text-decoration: none;
+}
+.social-link a:hover{
+     color:rgb(119, 104, 104)
+}
+header,section,footer{
+    flex:1;
+}
+@media (max-width: 600px) {
+.profile {
+flex-direction: column;
+align-items: flex-start;
+}
+• photo {
+max-width: 100%;
+ padding: 0; 
+ margin-bottom: 1rem;
+header-content {
+width: 100%;
+}}
